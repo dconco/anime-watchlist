@@ -1,9 +1,9 @@
-# My Favorite anime
+<img width="1175" height="728" alt="image" src="https://github.com/user-attachments/assets/d92c705d-828f-4925-a328-1c66b92b68b8" /># My Favorite anime
 
 1.   Eminence in Shadow (SE1-2) — waiting SE3
 2.   Demon Slayer SE1-4 – waiting SE5
 3.   She-ra and the Princesses of Power (SE 5)
-4.   Claymore - EP1-26
+4.   Claymore – EP1-26
 5.   Devil May Cry (SE1-2)
 6.   Kitti Katz (SE1) — waiting SE2
 7.   Sakamoto Days (SE1) — waiting SE2
@@ -94,6 +94,7 @@
 89.   Fire Force – still watching
 90.   Raya and the Last Dragon
 91.   DARLING in the FRANXX — (EP1-24)
+92.   A Returner's Magic Should Be Special (EP1-20) — waiting EP21 (season 2)
 
 
 
