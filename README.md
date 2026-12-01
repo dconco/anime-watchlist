@@ -1,6 +1,6 @@
 # My Favorite anime
 
-<img width="800" height="113" alt="image" src="https://github.com/user-attachments/assets/1bad9fb2-7b3e-4dc0-a5ff-0e8e9a067184" />
+[](https://github.com/user-attachments/assets/1bad9fb2-7b3e-4dc0-a5ff-0e8e9a067184)
 
 1.   Eminence in Shadow (SE1-2) — waiting SE3
 2.   Demon Slayer SE1-4 – waiting SE5
