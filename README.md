@@ -97,15 +97,16 @@
 89.   Fire Force – still watching
 90.   Raya and the Last Dragon
 91.   DARLING in the FRANXX — (EP1-24)
-92.   A Returner's Magic Should Be Special (EP1-20) — waiting EP21 (season 2)
+92.   A Returner's Magic Should Be Special (EP1-20) — waiting EP21 (season 2) [1 Dec, 2026]
+93.   Hexed [29 Nov, 2026]
 
 
 
 ——— TO WATCH ———
 
 Abomination
+
 Steps — November 20
-Hexed — November 26
 
 1. Fate/Zero
 2. Bleach: Thousand-Year Blood War
