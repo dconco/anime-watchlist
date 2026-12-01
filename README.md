@@ -96,9 +96,10 @@
 88.   Invincible Fight Girl (EP1-8)
 89.   Fire Force – still watching
 90.   Raya and the Last Dragon
-91.   DARLING in the FRANXX — (EP1-24) [Nov]
-92.   A Returner's Magic Should Be Special (EP1-20) — waiting EP21 (season 2) [1 Dec, 2026]
-93.   Hexed [29 Nov, 2026]
+91.   Trese (EP1-6) [Nov, 2026]
+92.   DARLING in the FRANXX (EP1-24) [Nov, 2026]
+93.   A Returner's Magic Should Be Special (EP1-20) — waiting EP21 (season 2) [1 Dec, 2026]
+94.   Hexed [29 Nov, 2026]
 
 
 
