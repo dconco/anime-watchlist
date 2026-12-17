@@ -98,8 +98,15 @@
 90.   Raya and the Last Dragon
 91.   Trese (EP1-6) [Nov, 2026]
 92.   DARLING in the FRANXX (EP1-24) [Nov, 2026]
-93.   A Returner's Magic Should Be Special (EP1-20) — waiting EP21 (season 2) [1 Dec, 2026]
+93.   A Returner's Magic Should Be Special (EP1-23) — waiting EP24 (season 2) [1 Dec, 2026]
 94.   Hexed [29 Nov, 2026]
+95.   My Hero Academia (SE1-SE2 EP25) [Dec, 2026]
+96.   Akame ga Kill! (EP1-24) [Dec, 2026]
+97.   Chainsaw Man (EP1-12) [Dec, 2026]
+98.   The World's Finest Assassin (EP1-12) [Dec, 2026]
+99.   Tower of God (EP1-13) [Dec, 2026]
+100.   Tower of God Season 2: Return of the Prince (EP1-13) [Dec, 2026]
+101.   Ragna Crimson (EP1-3)
 
 
 
@@ -115,7 +122,6 @@ Steps — November 20
 4. Fairy Tail (SE1–8)
 5. Fairy Tail: The Phoenix Priestess
 6. Hunter x Hunter
-7. My Hero Academia
 8. The misfit of the demon king Academy
 9. The Daily Life of the Immortal King
 10.   How a realistic heroes rebuilt the kingdom
